@@ -1,0 +1,6 @@
+{
+  "name": "Digital Trust & Fake Detection",
+  "description": "An AI-powered system to analyze digital content, detect fake information, and calculate a comprehensive trust score based on text, images, and user behavior.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
