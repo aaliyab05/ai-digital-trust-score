@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# AI-Based Digital Trust Score & Fake Content Detection System
 
-# Run and deploy your AI Studio app
+## 🚀 Project Overview
+This project detects deepfake and manipulated media using AI and assigns a Digital Trust Score (0–100%).
 
-This contains everything you need to run your app locally.
+## 🔧 Tech Stack
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Python (Deep Learning)
 
-View your app in AI Studio: https://ai.studio/apps/ab3bd498-b073-4a2c-ad10-0668605d43a0
+## 🔐 Features
+- Deepfake detection using CNN models
+- Digital Trust Score calculation
+- Secure storage using AES-256 encryption
+- Real-time dashboard (Neural Command Center)
 
-## Run Locally
+## 📊 Use Case
+Helps users verify authenticity of digital content and prevent misinformation.
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 📌 Future Improvements
+- Improve model accuracy
+- Add real-time API integration
+- Deploy on cloud
